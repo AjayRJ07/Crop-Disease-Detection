@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Dataset (300MB — too large)
+dataset/
+
+# Static temp uploads
+static/
+
+# OS
+.DS_Store
+Thumbs.db
